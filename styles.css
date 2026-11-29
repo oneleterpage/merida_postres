@@ -153,9 +153,9 @@
 }
 
 /* CONTACTO WHATSAPP */
-.whatsapp-section {
+.whatsapp-cta {
   background: #e8d8c5;
-  padding: 85px 0;
+  padding: 85px 24px;
   text-align: center;
 }
 
@@ -179,7 +179,7 @@
   color: #9b704f;
 }
 
-.whatsapp-content p {
+.whatsapp-content p:not(.eyebrow) {
   color: #806d5d;
   font-size: 13px;
   line-height: 1.9;
@@ -210,15 +210,6 @@
   font-size: 18px;
 }
 
-@media(max-width: 600px) {
-  .whatsapp-section {
-    padding: 70px 20px;
-  }
-
-  .whatsapp-content h2 {
-    font-size: 39px;
-  }
-}
 
 /* Ajustes de estructura: portada con historia integrada y dos secciones */
 .hero-description{max-width:470px;margin:22px 0 0;color:#f4dfc9;font-size:14px;line-height:1.85;text-shadow:0 2px 14px rgba(0,0,0,.55)}
