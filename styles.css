@@ -89,7 +89,10 @@
                         .products-heading{display:block}.products-heading>p{margin-top:15px}
                         .marquee{margin-left:-20px}.product-card{width:185px}
                         .product-image{height:170px}.store-grid{grid-template-columns:1fr;gap:35px}
-                        .store-photo{min-height:290px}.footer-inner{align-items:flex-start;flex-direction:column}.footer small{margin-top:8px}}
+                        .store-photo{min-height:290px}.footer-inner{align-items:flex-start;flex-direction:column}
+                        .footer small{margin-top:8px}
+                        .store-photo {height: 300px;}
+                       }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}}
 
 /* PORTADA CINEMATOGRÁFICA MÉRIDA */
@@ -209,7 +212,22 @@
 .whatsapp-button span {
   font-size: 18px;
 }
+/* FOTO DEL PUNTO FÍSICO */
+.store-photo {
+  width: 100%;
+  height: 430px;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 4px 45% 4px 4px;
+}
 
+.store-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
 
 /* Ajustes de estructura: portada con historia integrada y dos secciones */
 .hero-description{max-width:470px;margin:22px 0 0;color:#f4dfc9;font-size:14px;line-height:1.85;text-shadow:0 2px 14px rgba(0,0,0,.55)}
