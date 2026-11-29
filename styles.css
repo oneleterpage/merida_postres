@@ -152,6 +152,74 @@
   .hero-button{font-size:11px;padding:13px 15px}
 }
 
+/* CONTACTO WHATSAPP */
+.whatsapp-section {
+  background: #e8d8c5;
+  padding: 85px 0;
+  text-align: center;
+}
+
+.whatsapp-content {
+  max-width: 650px;
+  margin: auto;
+}
+
+.whatsapp-content .eyebrow {
+  color: #9a7052;
+  margin-bottom: 15px;
+}
+
+.whatsapp-content h2 {
+  font-size: clamp(38px, 5vw, 55px);
+  margin: 15px 0;
+  color: #3f2b20;
+}
+
+.whatsapp-content h2 em {
+  color: #9b704f;
+}
+
+.whatsapp-content p {
+  color: #806d5d;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 15px auto 25px;
+}
+
+.whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 25px;
+  background: #3f2b20;
+  color: #fffaf4;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 3px;
+  transition: .25s;
+}
+
+.whatsapp-button:hover {
+  background: #654633;
+  transform: translateY(-3px);
+}
+
+.whatsapp-button span {
+  font-size: 18px;
+}
+
+@media(max-width: 600px) {
+  .whatsapp-section {
+    padding: 70px 20px;
+  }
+
+  .whatsapp-content h2 {
+    font-size: 39px;
+  }
+}
+
 /* Ajustes de estructura: portada con historia integrada y dos secciones */
 .hero-description{max-width:470px;margin:22px 0 0;color:#f4dfc9;font-size:14px;line-height:1.85;text-shadow:0 2px 14px rgba(0,0,0,.55)}
 @media(max-width:850px){.hero-description{margin:18px 0 0 auto;max-width:420px;font-size:13px}}
