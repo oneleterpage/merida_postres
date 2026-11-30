@@ -233,3 +233,41 @@
 .hero-description{max-width:470px;margin:22px 0 0;color:#f4dfc9;font-size:14px;line-height:1.85;text-shadow:0 2px 14px rgba(0,0,0,.55)}
 @media(max-width:850px){.hero-description{margin:18px 0 0 auto;max-width:420px;font-size:13px}}
 @media(max-width:480px){.hero-description{font-size:12px;line-height:1.7;max-width:360px}}
+
+/* RESTAURAR DISTRIBUCIÓN DE LA SECCIÓN TIENDA */
+.store-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 85px;
+  align-items: center;
+  width: min(1180px, calc(100% - 64px));
+  margin: auto;
+}
+
+.store-photo {
+  width: 100%;
+  height: 430px;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 4px 45% 4px 4px;
+}
+
+.store-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+@media(max-width:850px) {
+  .store-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    width: calc(100% - 40px);
+  }
+
+  .store-photo {
+    height: 300px;
+  }
+}
