@@ -287,3 +287,26 @@ img.product-image {
   object-fit: contain;
   border: 1px solid rgba(101,70,51,.10);
 }
+/* CARRUSELES DESLIZABLES EN MÓVILES */
+@media (max-width: 850px) {
+
+  .marquee {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none;
+  }
+
+  .marquee::-webkit-scrollbar {
+    display: none;
+  }
+
+  .marquee-track {
+    animation: none !important;
+    transform: none;
+    width: max-content;
+  }
+
+}
