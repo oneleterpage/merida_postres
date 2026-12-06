@@ -280,3 +280,14 @@
   object-position: center;
   border-radius: 4px;
 }
+/* FONDO DE LAS FOTOGRAFÍAS */
+img.product-image {
+  background: linear-gradient(
+    145deg,
+    #f5e9dc,
+    #dfc9b3
+  );
+  padding: 8px;
+  object-fit: contain;
+  border: 1px solid rgba(101,70,51,.10);
+}
