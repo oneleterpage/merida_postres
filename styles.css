@@ -70,6 +70,18 @@
 .instagram{display:block;color:#9a7052;font-size:11px;text-decoration:none;margin-top:20px}
 .footer{background:var(--dark);color:var(--cream);padding:42px 0}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:17px}
+/* FOOTER CENTRADO */
+.footer-inner {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.footer small {
+  text-align: center;
+}
 .footer p{font-size:11px;color:#d4c2b2}
 .footer a:not(.footer-brand){font-size:11px;color:#e5d5c7;text-decoration:none}
 .footer small{width:100%;border-top:1px solid #ffffff26;padding-top:16px;color:#bda998;font-size:9px}
