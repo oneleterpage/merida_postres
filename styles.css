@@ -308,22 +308,6 @@
 
 }
 
-/* Base donde se apoya el postre */
-.product-image::after {
-  content: "";
-  position: absolute;
-  bottom: 22px;
-  width: 65%;
-  height: 17px;
-  border-radius: 50%;
-  background: linear-gradient(
-    180deg,
-    #e8d5bf,
-    #c9aa8c
-  );
-  box-shadow: 0 7px 12px rgba(75,48,30,.16);
-}
-
 .product-image img {
   position: relative;
   z-index: 2;
@@ -388,4 +372,14 @@
   .product-image {
     height: 170px;
   }
+}
+/* EVITAR QUE LOS PRODUCTOS SALTEN A OTRA FILA */
+.marquee-track {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+}
+
+.product-card {
+  flex: 0 0 230px;
 }
